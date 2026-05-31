@@ -10,7 +10,7 @@ langgraph
 
 # Agent frameworks
 crewai
-agent-framework[all]==1.0.1
+# agent-framework[all]==1.0.1
 autogen-agentchat
 autogen-core
 autogen-ext[openai]
@@ -21,3 +21,5 @@ fastembed
 
 # Utilities
 python-dotenv
+chainlit
+markdown2

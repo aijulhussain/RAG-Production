@@ -31,7 +31,8 @@ from agent_framework import (
     WorkflowContext,
     executor,
 )
-from agent_framework.openai import OpenAIChatCompletionClient
+from agent_framework import OpenAIChatCompletionClient
+from langchain_google_genai import ChatGoogleGenerativeAI
 
 from tools import rag
 
@@ -56,7 +57,7 @@ SPECIALIST_COUNT = len(SPECIALISTS)
 
 # ── Shared client ─────────────────────────────────────────────────────────────
 
-client = OpenAIChatCompletionClient(
+client = ChatGoogleGenerativeAI(
     model=GEMINI_MODEL,
     api_key=os.getenv("GOOGLE_API_KEY"),
     base_url=GEMINI_BASE_URL,
